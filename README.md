@@ -1,6 +1,6 @@
 # @fozikio/tools-reasoning
 
-> **This repository is archived.** These tools have been part of [cortex-engine](https://github.com/Fozikio/cortex-engine) since 1.0.0, and that project is finished too. Nothing here is maintained.
+> **This repository is archived.** These tools have been part of [cortex-engine](https://github.com/Fozikio/cortex-engine) since 1.0.0, and that project is a retired experiment too. Nothing here is maintained.
 
 
 > **Built into cortex-engine v1.0.0+**
